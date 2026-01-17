@@ -1,3 +1,3 @@
 # Projekt: Zadanie Git
-Technology: React Native
+Technology: Flutter
 Index: 137621
