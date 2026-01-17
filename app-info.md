@@ -1,3 +1,3 @@
 # Projekt: Zadanie Git
-Technology: NativeScript
+Technology: React Native
 Index: 137621
